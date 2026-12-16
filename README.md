@@ -73,7 +73,7 @@ To make it work in production, one of the following is required:
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/AbdullahSameh10/News-Feed.git
+git clone https://github.com/Eng-AbdullahSameh/News-Feed.git
 cd News-Feed
 ```
 
@@ -129,7 +129,7 @@ The app will run on: [http://localhost:5173](http://localhost:5173)
 ## 👤 Author
 
 **Abdullah Sameh**  
-GitHub: https://github.com/AbdullahSameh10
+GitHub: https://github.com/Eng-AbdullahSameh
 
 ---
 
